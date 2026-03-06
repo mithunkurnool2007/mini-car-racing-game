@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Night Racer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="score-board">SCORE: <span id="score">0</span></div>
+
+    <div class="game-container">
+        <!-- Retro scanlines overlay -->
+        <div class="scanlines"></div>
+
+        <div class="start-screen">
+            <h1>Night Racer</h1>
+            <p>Use Arrow Keys to Steer</p>
+            <p>Avoid collisions and survive!</p>
+            <p class="blink">Click to Start Engine</p>
+        </div>
+
+        <div class="game-area"></div>
+
+        <div class="game-over hide">
+            <h2>CRASHED!</h2>
+            <p>Your Score: <span id="final-score">0</span></p>
+            <p class="blink">Click to Restart</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
